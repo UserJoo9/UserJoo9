@@ -1,5 +1,5 @@
 # Youssef Alkhodary
-### B.Sc. ICT | Specialized in IP Networking, Cybersecurity & Python Development | Educator & Content Creator
+### B.Sc. ICT | Specialized in IP Cybersecurity | Educator & Content Creator
 
 I engineer secure network infrastructures, build intelligent software, and empower the digital community. With 4+ years of expertise bridging the gap between hardware precision and software intelligence, I specialize in robust networking, cybersecurity, and embedded systems. 
 
