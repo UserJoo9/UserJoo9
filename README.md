@@ -1,42 +1,60 @@
+<div align="center">
+
 # Youssef Alkhodary
-### B.Sc. ICT | Specialized in IP Cybersecurity | Educator & Content Creator
 
-I engineer secure network infrastructures, build intelligent software, and empower the digital community. With 4+ years of expertise bridging the gap between hardware precision and software intelligence, I specialize in robust networking, cybersecurity, and embedded systems. 
+**Security researcher · Network and embedded engineer · Educator**
 
-Beyond the architecture, I act as a digital catalyst—distilling complex tech concepts into high-impact content for thousands of innovators across YouTube, Instagram and TikTok.
+I break networks to understand them, then build the tooling that holds them together. Freelance security researcher based in Egypt, shipping open-source tools people actually run.
 
-📍 Based in Egypt
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-alkhodary-36b0311b6/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@yalkhodary)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yalkhodary)
 
----
-
-### 🛠️ Tech Stack & Arsenal
-
-<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
-  <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python"/></a>
-  <a href="https://fastapi.tiangolo.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" width="36" height="36" alt="FastAPI"/></a>
-  <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL"/></a>
-  <a href="https://store.arduino.cc/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" width="36" height="36" alt="Arduino"/></a>
-  <a href="https://www.linux.org"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux"/></a>
 </div>
 
 ---
 
-### 🔗 Connect With Me
+## What I do
 
-<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
-  <a href="https://www.linkedin.com/in/youssef-alkhodary-36b0311b6/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/yalkhodary"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" alt="Instagram"/></a>
-  <a href="https://www.youtube.com/@yalkhodary"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" alt="YouTube"/></a>
+- **Network security**: auditing Wi-Fi and IP infrastructure, mapping real attack paths, then writing the fix.
+- **Systems tooling**: Python utilities for quota enforcement, memory management, automation and forensic triage.
+- **Embedded and mobile**: ESP32/ESP8266 firmware, Android gateways, Flutter apps, low-level device work.
+- **Teaching**: turning hard security concepts into content for a community of thousands.
+
+## Featured work
+
+| Project | Stars | Stack | What it is |
+|---|---|---|---|
+| **[Netrex](https://github.com/UserJoo9/Netrex)** | 253 | Python | Open-source home gateway that splits one limited internet bundle fairly: per-person quotas on every device, live usage, speed control, ad blocking, VPN. |
+| **[WiFi-Nightmare](https://github.com/UserJoo9/WiFi-Nightmare)** | 88 | Python, ESP32 | Hybrid Wi-Fi auditor with a Python CLI and ESP32 hardware acceleration: evil twin, handshake capture, deauth. |
+| **[Trrn](https://github.com/UserJoo9/Trrn)** | 52 | Dart, Android | Turns a SIM-holding Android phone into a home cellular gateway: relayed two-way calls, dual-SIM control, SMS to your iPhone over local Wi-Fi. |
+| **[ApplePie](https://github.com/UserJoo9/ApplePie)** | 35 | Python | Activation-lock research tool for A12+ iPhones and iPads. |
+| **[Shaghal](https://github.com/UserJoo9/Shaghal)** | 13 | Dart, Flutter | Media player for iPhone that plays almost any format, including .opus. |
+| **[MemX](https://github.com/UserJoo9/MemX)** | 12 | Python | Reclaims inactive RAM instantly and keeps the system responsive. |
+
+## Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![ESP32](https://img.shields.io/badge/ESP32-000000?style=flat-square&logo=espressif&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## GitHub
+
+<div align="center">
+
+![Stats](https://github-readme-stats.vercel.app/api?username=UserJoo9&show_icons=true&theme=tokyonight&hide_border=true)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=UserJoo9&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=UserJoo9&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)
+
 </div>
 
 ---
 
-### 📊 GitHub Analytics
-
-<a href="https://github.com/UserJoo9">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=UserJoo9&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="Youssef Alkhodary's GitHub streak stats" />
-</a>
-
----
-
-> 💡 *“True engineering isn’t just about building systems; it’s about securing them and inspiring the minds that follow.”*
+> True engineering is not just about building systems; it is about securing them and inspiring the minds that follow.
