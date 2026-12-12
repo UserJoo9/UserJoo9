@@ -1,5 +1,5 @@
 # Youssef Alkhodary
-### B.Sc. ICT | Specialized in IP Cybersecurity | Educator & Content Creator
+### B.Sc. ICT | Specialized in Cybersecurity | Educator & Content Creator
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0891B2&vCenter=true&width=560&lines=Security+Researcher;Network+and+Embedded+Engineer;Educator+and+Content+Creator" alt="Security Researcher, Network and Embedded Engineer, Educator" />
 
